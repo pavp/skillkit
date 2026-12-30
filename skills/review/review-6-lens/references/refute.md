@@ -69,7 +69,7 @@ Prompt each refuter with exactly these steps; it sees only its prompt, so every 
 
 ## Output
 
-Reason freely first — which candidate refutations you tested and why each held or failed is useful, and testing an argument you then reject is the work, not noise. Then **end** with the verdict as the last thing you emit. The verdict is what the orchestrator parses; everything above it is deliberation it ignores.
+Before the verdict you may list what you checked, one short line each: `<file>:<line>` and what the code there shows. **End** with the verdict as the last thing you emit; the orchestrator parses only the verdict.
 
 Verdict when refuted — the `> **Refuted by:**` block defined in `finding-shape.md`, which the orchestrator appends verbatim:
 
