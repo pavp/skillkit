@@ -69,7 +69,7 @@ Prompt each refuter with exactly these steps; it sees only its prompt, so every 
 
 ## Output
 
-Before the verdict you may list what you checked, one short line each: `<file>:<line>` and what the code there shows. **End** with the verdict as the last thing you emit; the orchestrator parses only the verdict.
+Before the verdict, list what you checked, one short line each: `<file>:<line>` and what the code there shows. **End** with the verdict as the last thing you emit; the orchestrator parses only the verdict.
 
 Verdict when refuted — the `> **Refuted by:**` block defined in `finding-shape.md`, which the orchestrator appends verbatim:
 
