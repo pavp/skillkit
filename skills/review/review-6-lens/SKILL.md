@@ -4,7 +4,7 @@ description: "Reviews a diff from any git range — branch, PR, commits, tag, me
 license: Apache-2.0
 metadata:
   author: pedro-villarreal(pavp)
-  version: 1.16.1
+  version: 1.16.2
 ---
 
 Review a diff through **6 isolated read-only lenses** (Risk, Readability, Reliability, Resilience, Architecture, Spec), then aggregate by severity, merging only the same defect seen by two lenses.
